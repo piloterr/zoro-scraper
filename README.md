@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Zoro Product API](#zoro-product-api) | `/v2/zoro/product` | 2 | Get a Zoro product page |
-| [Zoro Search API](#zoro-search-api) | `/v2/zoro/search` | 2 | Search Zoro by keyword or category URL. Returns product cards with USD price, brand, Zoro number, and pagination. |
+| [Zoro Product API](#zoro-product-api) | `/v2/zoro/product` | 200 | Get a Zoro product page |
+| [Zoro Search API](#zoro-search-api) | `/v2/zoro/search` | 200 | Search Zoro by keyword or category URL. Returns product cards with USD price, brand, Zoro number, and pagination. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Get a Zoro product page: title, brand, USD price, Zoro number, manufacturer number, images, and specifications.
 
-`GET | POST https://api.piloterr.com/v2/zoro/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/zoro/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -254,7 +254,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Zoro by keyword or category URL. Returns product cards with USD price, brand, Zoro number, and pagination.
 
-`GET | POST https://api.piloterr.com/v2/zoro/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/zoro/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -445,7 +445,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/zoro/product` **2**, `/v2/zoro/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/zoro/product` **200**, `/v2/zoro/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Zoro API return?
 
